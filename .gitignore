@@ -1,10 +1,24 @@
-# id-template build system stored here - created by 'make'
-lib/
-.refcache/
-
-# draft build results not kept in repo
-draft-ietf-anima-constrained-join-proxy.html
+*~
+/*-[0-9][0-9].xml
+archive.json
 draft-ietf-anima-constrained-join-proxy.xml
-
-# IDEs
-.idea/
+Gemfile.lock
+/.gems/
+*.html
+/.idea/
+/lib
+/.*.mk
+/node_modules/
+package-lock.json
+*.pdf
+*.redxml
+/.refcache
+report.xml
+*.swp
+.tags
+*.txt
+*.upload
+/.venv/
+/versioned/
+/.vscode/
+!requirements.txt
